@@ -1,1 +1,2 @@
-[course1](course1)
+Deep Learning Courses:
+* [course1](course1)
