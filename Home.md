@@ -1,0 +1,6 @@
+# Supplementary notes for deep learning lectures.
+
+
+### [Course 1: Neural Networks and Deep Learning](Course1)
+
+### [Course 2: Improving Deep Neural Networks](Course2)
