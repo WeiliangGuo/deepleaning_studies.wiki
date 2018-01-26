@@ -82,6 +82,8 @@ Momentum is a technique to reduce oscillations. During each iteration of trainin
 ### Adam optimization algorithm
 [An overview of gradient descent optimization algorithms](http://ruder.io/optimizing-gradient-descent/)
 
+Adam algorithm combines RMSprop with momentum.
+
 Default values for β_1 (RMSprop) and β_2 (Adam) are 0.9 and 0.999. Default value for ε is 10^-8.
 
 Adam works well in practice and compares favorably to other adaptive learning-method algorithms.
