@@ -63,11 +63,15 @@ Don't use it when training.
 [Andrew's previous tutorials explain better about gradient checking.](https://www.coursera.org/learn/machine-learning/lecture/Y3s6r/gradient-checking)
 
 ### 2.2.2 Understanding mini-batch gradient descent
-When the mini-batch size equals size of the whole training set, then it's called as batch gradient descent.
+When the mini-batch size equals size of the whole training set, then it's called batch gradient descent.
 
 When the mini-batch size equals to 1, then it's stochastic gradient descent.
 
+The weights are updated after running each batch size of training example(s).
+
 In practice, when training set is very large, the mini-batch should be neither too large nor too small (typical values: 64, 128, 256). It's a hyper-parameter. In contrast, with small training set, batch gradient descent works just fine.
+
+Usually finding the best optimum for minimizing the cost function is either too time-consuming(batch gradient descent) or just impossible(SGD or mini-batch gradient descent), so the goal is just to find a reasonably good optimum.
 
 ### 2.2.5 Bias correction in exponentially weighted average
 Bias correction helps reduce initial biases when starting EWA calculations. But this technique becomes trivial when you don't care about too much about the initial biases since after initial phase, bias problem reduces itself.
