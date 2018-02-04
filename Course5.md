@@ -7,3 +7,6 @@ Character level language models are more computationally expensive and harder to
 Vanilla RNNs are weak at capturing long-term dependencies because they always suffer from vanishing gradient problems. 
 
 Sometimes they may also suffer from exploding gradient problems. This is easier to spot because the parameters just blow up and you might often see NaNs (Not A Number) meaning numerical overflow, one robust solution is gradient clipping: look at gradient vectors, when they are exceeding some threshold, re-scale some of the gradient vectors.
+
+### 5.1.10 LSTM
+LSTM is even more powerful than GRU and more frequently used.
