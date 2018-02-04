@@ -23,3 +23,8 @@ To overcome above-mentioned problems, we instead use word embeddings to represen
 
 ### 2.2.2 Using word embeddings
 Trained word embeddings(algorithms such as Word2Vec for this are unsupervised) from very large data set of unlabeled texts can be used for other NLP tasks such as Named Entity Recognition whose training data are much smaller(harder to collect), it's kind of transfer learning.
+#### Steps of transfer learning for word embeddings
+1. Learn word embeddings from large text corpus. (1 ~ 100 Billion words) or download pre-trained word embeddings.
+2. Transfer embedding to new task with smaller training set. (say, 100k words).
+3. Optional: Continue to fine-tune the word embeddings with new data.
+Transfer learning from word embeddings are useful for Named Entity Recognition, Text Summarization, Co-reference Resolution, Parsing; less useful for Language Modeling, Machine Translation,    
