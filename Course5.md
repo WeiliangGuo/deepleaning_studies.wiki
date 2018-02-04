@@ -11,7 +11,7 @@ Sometimes they may also suffer from exploding gradient problems. This is easier 
 ### 5.1.10 LSTM
 LSTM is even more powerful than GRU and more frequently used.
 
-### 5.1.10 BRNN
+### 5.1.11 BRNN
 BRNN is powerful because it uses both previous and future information from a sequence. The con is you can only make predictions after it finished processing the whole sequence.
 
 ### 5.2.01 Word Representation
