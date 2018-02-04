@@ -27,4 +27,10 @@ Trained word embeddings(algorithms such as Word2Vec for this are unsupervised) f
 1. Learn word embeddings from large text corpus. (1 ~ 100 Billion words) or download pre-trained word embeddings.
 2. Transfer embedding to new task with smaller training set. (say, 100k words).
 3. Optional: Continue to fine-tune the word embeddings with new data.
-Transfer learning from word embeddings are useful for Named Entity Recognition, Text Summarization, Co-reference Resolution, Parsing; less useful for Language Modeling, Machine Translation,    
+
+Transfer learning from word embeddings are useful for Named Entity Recognition, Text Summarization, Co-reference Resolution, Parsing; less useful for Language Modeling, Machine Translation.
+
+### Properties of word embeddings
+
+
+ 
