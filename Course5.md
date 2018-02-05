@@ -36,4 +36,4 @@ Use cosine similarity to find which e<sub>?</sub> are semantically similar to e<
 [Why does word2vec use cosine-similarity?](https://stackoverflow.com/questions/38423387/why-does-word2vec-use-cosine-similarity)
 
 ### 5.2.4 Embedding matrix
-Assume the vocabulary size of a corpus is 10000, so what we really want is an embedding matrix, whose shape is (#features, voca_size). Word2Vec is a learning algorithm used to achieve this.
+All word embeddings that are stacked on top of each other is the so-called embedding matrix, whose shape is (#features, voca_size). Word2Vec is a learning algorithm used to achieve this.
