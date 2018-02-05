@@ -21,7 +21,7 @@ You may order all these words from the vocabulary alphabetically. Assume the siz
 #### --- Word embedding
 To overcome above-mentioned problems, we instead use word embeddings to represent words. The word  embedding of each word is a same-sized feature vector with usually a much smaller shape compared to one-hot vector. For instance, the features are ```['gender', 'food', 'age']```, so the element values of features of words ```"man"```, ```"woman"``` may be ```[0.3, 0.002, 0.01]``` and ```[0.4, 0.003, 0.02]``` respectively, but , word ```"apple"``` would be ```[-0.2, 0.9, 0.04]```. This tells us that the concepts of ```"man"``` and ```"woman"``` are closer to feature ```'gender'```, whereas ```"apple"``` is closer to feature ```'food'```. This implies that ```"man"``` is more semantically similar to ```"woman"``` other than to ```"apple"```. However in reality the features are not so intuitively to interpret like this.
 
-### 2.2.2 Using word embeddings
+### 5.2.2 Using word embeddings
 Trained word embeddings(algorithms such as Word2Vec for this are unsupervised) from very large data set of unlabeled texts can be used for other NLP tasks such as Named Entity Recognition whose training data are much smaller(harder to collect), it's kind of transfer learning.
 #### Steps of transfer learning for word embeddings
 1. Learn word embeddings from large text corpus. (1 ~ 100 Billion words) or download pre-trained word embeddings.
@@ -30,9 +30,10 @@ Trained word embeddings(algorithms such as Word2Vec for this are unsupervised) f
 
 Transfer learning from word embeddings are useful for Named Entity Recognition, Text Summarization, Co-reference Resolution, Parsing; less useful for Language Modeling, Machine Translation.
 
-### Properties of word embeddings
+### 5.2.3 Properties of word embeddings
 Use cosine similarity to find which e<sub>?</sub> are semantically similar to e<sub>woman</sub> s.t. e<sub>man</sub> - e<sub>woman</sub> ≈ e<sub>king</sub> - e<sub>?</sub> holds.
 
 [Why does word2vec use cosine-similarity?](https://stackoverflow.com/questions/38423387/why-does-word2vec-use-cosine-similarity)
 
-
+### 5.2.4 Embedding matrix
+Assume the vocabulary size of a corpus is 10000, so what we really want is an embedding matrix, whose shape is (#features, voca_size). Word2Vec is a learning algorithm used to achieve this.
