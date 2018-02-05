@@ -22,7 +22,7 @@ You may order all these words from the vocabulary alphabetically. Assume the siz
 To overcome above-mentioned problems, we instead use word embeddings to represent words. The word  embedding of each word is a same-sized feature vector with usually a much smaller shape compared to one-hot vector. For instance, the features are ```['gender', 'food', 'age']```, so the element values of features of words ```"man"```, ```"woman"``` may be ```[0.3, 0.002, 0.01]``` and ```[0.4, 0.003, 0.02]``` respectively, but , word ```"apple"``` would be ```[-0.2, 0.9, 0.04]```. This tells us that the concepts of ```"man"``` and ```"woman"``` are closer to feature ```'gender'```, whereas ```"apple"``` is closer to feature ```'food'```. This implies that ```"man"``` is more semantically similar to ```"woman"``` other than to ```"apple"```. However in reality the features are not so intuitively to interpret like this.
 
 ### 5.2.2 Using word embeddings
-Trained word embeddings(algorithms such as Word2Vec for this are unsupervised) from very large data set of unlabeled texts can be used for other NLP tasks such as Named Entity Recognition whose training data are much smaller(harder to collect), it's kind of transfer learning.
+Trained word embeddings(see 5.2.7 for more details) from very large data set of unlabeled texts can be used for other NLP tasks such as Named Entity Recognition whose training data are much smaller(harder to collect), it's kind of transfer learning.
 #### Steps of transfer learning for word embeddings
 1. Learn word embeddings from large text corpus. (1 ~ 100 Billion words) or download pre-trained word embeddings.
 2. Transfer embedding to new task with smaller training set. (say, 100k words).
@@ -40,3 +40,10 @@ Concatenating All word embeddings which are column vectors is the so-called embe
 
 ### 5.2.6 Word2Vec
 [This tutorial may explain word2vec clearer.](http://mccormickml.com/2016/04/19/word2vec-tutorial-the-skip-gram-model/)
+
+### 5.2.7 Negative sampling
+In addition to the tutorial indicated above, word2vec is actually sort of self-supervised learning algorithm because the labeled data are automatically generated word pairs. 
+
+After training, the model predicts whether an unseen new word pair of words are context-word and target word.
+
+Recommended value for context window size k: 5~20 for smaller data sets; 2~5 for larger data sets.
