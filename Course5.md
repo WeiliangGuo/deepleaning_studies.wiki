@@ -46,4 +46,4 @@ In addition to the tutorial indicated above, word2vec is actually sort of self-s
 
 After training, the model predicts whether an unseen new word pair of words are context-word and target word.
 
-Recommended value for context window size k: 5 ~ 20 for smaller data sets; 2 ~ 5 for larger data sets.
+Recommended value for #negative examples k: 5 ~ 20 for smaller data sets; 2 ~ 5 for larger data sets.
