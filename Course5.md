@@ -31,6 +31,8 @@ Trained word embeddings(algorithms such as Word2Vec for this are unsupervised) f
 Transfer learning from word embeddings are useful for Named Entity Recognition, Text Summarization, Co-reference Resolution, Parsing; less useful for Language Modeling, Machine Translation.
 
 ### Properties of word embeddings
+Use cosine similarity to find which e<sub>?</sub> are semantically similar to e<sub>woman</sub> s.t. e<sub>man</sub> - e<sub>woman</sub> ≈ e<sub>king</sub> - e<sub>?</sub> holds.
+
+[Why does word2vec use cosine-similarity?](https://stackoverflow.com/questions/38423387/why-does-word2vec-use-cosine-similarity)
 
 
- 
