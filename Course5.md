@@ -1,7 +1,7 @@
 # Course 5: Sequence Models 
 
 ### 5.1.7 Sampling Novel Sequences
-Character level language models are more computationally expensive and harder to train, they are usually used for more specialized cases, like with more specialized vocabulary. They usually handle better unknown words than word level language models.
+Character level language models are more computationally expensive and harder to train, they are usually used for more specialized cases, like with more specialized vocabulary. They usually handle better unknown words than word level language models. Word level language models are better at capturing longer dependencies.
 
 ### 5.1.8 Vanishing Gradients with RNNs
 Vanilla RNNs are weak at capturing long-term dependencies because they always suffer from vanishing gradient problems. 
