@@ -1,0 +1,1 @@
+CNNs are designed to discover **position-invariant** features of their inputs whereas RNNs are used for sequential data (with positional information). 
