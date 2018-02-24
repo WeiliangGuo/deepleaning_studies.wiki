@@ -39,7 +39,7 @@ Use cosine similarity to find which e<sub>?</sub> are semantically similar to e<
 Concatenating All word embeddings which are column vectors is the so-called embedding matrix, whose shape is (#features, voca_size). Word2Vec is a learning algorithm used to achieve this.
 
 ### 5.2.6 Word2Vec
-[This tutorial may explain word2vec clearer.](http://mccormickml.com/2016/04/19/word2vec-tutorial-the-skip-gram-model/)
+[A nice tutorial on word2vec.](http://mccormickml.com/2016/04/19/word2vec-tutorial-the-skip-gram-model/)
 
 ### 5.2.7 Negative sampling
 In addition to the tutorial indicated above, word2vec is actually sort of self-supervised learning algorithm because the labeled data are automatically generated word pairs. 
