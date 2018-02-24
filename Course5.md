@@ -47,3 +47,6 @@ In addition to the tutorial indicated above, word2vec is actually sort of self-s
 After training, the model predicts whether an unseen new word pair of words are context-word and target word.
 
 Recommended value for #negative examples k: 5 ~ 20 for smaller data sets; 2 ~ 5 for larger data sets.
+
+### 5.3.6 Bleu Score
+This can be used for evaluating an machine translation system or image captioning system, but not for speech recognition.
