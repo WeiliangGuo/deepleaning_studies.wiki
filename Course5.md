@@ -41,6 +41,9 @@ Concatenating All word embeddings which are column vectors is the so-called embe
 ### 5.2.6 Word2Vec
 [A nice tutorial on word2vec.](http://mccormickml.com/2016/04/19/word2vec-tutorial-the-skip-gram-model/)
 
+In practice we usually just used pre-trained word-embeddings. 
+[fastText is one of the most popular one for this. It supports various different languages.](https://fasttext.cc/)
+
 ### 5.2.7 Negative sampling
 In addition to the tutorial indicated above, word2vec is actually sort of self-supervised learning algorithm because the labeled data are automatically generated word pairs. 
 
