@@ -1,1 +1,8 @@
 CNNs are designed to discover **position-invariant** features of their inputs whereas RNNs are used for sequential data (with positional information). 
+
+### 4.1.5 Strided convolutions
+<img src="https://latex.codecogs.com/gif.latex?\inline&space;n*n" title="n*n" /> image, <img src="https://latex.codecogs.com/gif.latex?\inline&space;f*f" title="f*f" /> filter. Padding p, stride s
+
+**image shape after performing strided convolutions and zero-padding:**
+
+<img src="https://latex.codecogs.com/gif.latex?\inline&space;\lfloor&space;\frac{n&plus;2p-f}{s}&plus;1&space;\rfloor&space;*&space;\lfloor&space;\frac{n&plus;2p-f}{s}&plus;1&space;\rfloor" title="\lfloor \frac{n+2p-f}{s}+1 \rfloor * \lfloor \frac{n+2p-f}{s}+1 \rfloor" />
