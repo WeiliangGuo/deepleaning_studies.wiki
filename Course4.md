@@ -21,3 +21,8 @@ For each filter: <img src="https://latex.codecogs.com/gif.latex?\inline&space;f^
 Activations applied on results  of convolutions(m training examples): <img src="https://latex.codecogs.com/gif.latex?\inline&space;A^{[l]}&space;\rightarrow&space;m*n_{h}^{[l]}*n_{w}^{[l]}*n_{c}^{[l]}" title="A^{[l]} \rightarrow m*n_{h}^{[l]}*n_{w}^{[l]}*n_{c}^{[l]}" />
 
 Bias: one real number for each filter: <img src="https://latex.codecogs.com/gif.latex?\inline&space;(1,1,1,n^{[l]}_{c})" title="(1,1,1,n^{[l]}_{c})" />
+
+### 1.1.9 Pooling layers
+In addition to using convolutional operations in convnets, we also often use pooling layers which are used to reduce the model complexity to speed up computation as well as making feature detection more robust.
+
+Notes: There are no (NOT hyper-parameters)parameters in pooling layers hence the back-propagation process has no effect in these layers.
