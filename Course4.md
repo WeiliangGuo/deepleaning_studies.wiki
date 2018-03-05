@@ -6,3 +6,6 @@ CNNs are designed to discover **position-invariant** features of their inputs wh
 **image shape after performing strided convolutions and zero-padding:**
 
 <img src="https://latex.codecogs.com/gif.latex?\inline&space;\lfloor&space;\frac{n&plus;2p-f}{s}&plus;1&space;\rfloor&space;*&space;\lfloor&space;\frac{n&plus;2p-f}{s}&plus;1&space;\rfloor" title="\lfloor \frac{n+2p-f}{s}+1 \rfloor * \lfloor \frac{n+2p-f}{s}+1 \rfloor" />
+
+### 4.1.7 One layer of convolutional neural network
+If layer **_l_** is a conv layer:
