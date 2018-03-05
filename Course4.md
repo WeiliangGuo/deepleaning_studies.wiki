@@ -10,4 +10,8 @@ CNNs are designed to discover **position-invariant** features of their inputs wh
 ### 4.1.7 One layer of convolutional neural network
 If layer **_l_** is a conv layer:
 
-f<sup>[_l_]</sup> = filter size, p<sup>[_l_]</sup> = padding, s<sup>[_l_]</sup> = stride, <img src="https://latex.codecogs.com/gif.latex?\inline&space;n_{c}^{[l]}" title="n_{c}^{[l]}" />= # of filters
+Input: <img src="https://latex.codecogs.com/gif.latex?\inline&space;n_{h}^{[l-1]}*n_{w}^{[l-1]}*n_{c}^{[l-1]}" title="n_{h}^{[l-1]}*n_{w}^{[l-1]}*n_{c}^{[l-1]}" />, h stands for height and w for width.
+
+f<sup>[_l_]</sup> = filter size, p<sup>[_l_]</sup> = padding, s<sup>[_l_]</sup> = stride, <img src="https://latex.codecogs.com/gif.latex?\inline&space;n_{c}^{[l]}" title="n_{c}^{[l]}" />= # of filters, here c stands for # of channels.
+
+For each filter: 
