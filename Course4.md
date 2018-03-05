@@ -19,3 +19,5 @@ f<sup>[_l_]</sup> = filter size, p<sup>[_l_]</sup> = padding, s<sup>[_l_]</sup> 
 For each filter: <img src="https://latex.codecogs.com/gif.latex?\inline&space;f^{[l]}*f^{[l]}*n_c^{[l-1]}" title="f^{[l]}*f^{[l]}*n_c^{[l-1]}" />
 
 Activations applied on results  of convolutions(m training examples): <img src="https://latex.codecogs.com/gif.latex?\inline&space;A^{[l]}&space;\rightarrow&space;m*n_{h}^{[l]}*n_{w}^{[l]}*n_{c}^{[l]}" title="A^{[l]} \rightarrow m*n_{h}^{[l]}*n_{w}^{[l]}*n_{c}^{[l]}" />
+
+Bias: one real number for each filter: <img src="https://latex.codecogs.com/gif.latex?\inline&space;(1,1,1,n^{[l]}_{c})" title="(1,1,1,n^{[l]}_{c})" />
