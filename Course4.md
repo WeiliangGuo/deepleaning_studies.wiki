@@ -12,6 +12,8 @@ If layer **_l_** is a conv layer:
 
 Input: <img src="https://latex.codecogs.com/gif.latex?\inline&space;n_{h}^{[l-1]}*n_{w}^{[l-1]}*n_{c}^{[l-1]}" title="n_{h}^{[l-1]}*n_{w}^{[l-1]}*n_{c}^{[l-1]}" />, h stands for height and w for width.
 
+Output: <img src="https://latex.codecogs.com/gif.latex?\inline&space;n_{h}^{[l]}*n_{w}^{[l]}*n_{c}^{[l]}" title="n_{h}^{[l]}*n_{w}^{[l]}*n_{c}^{[l]}" />
+
 f<sup>[_l_]</sup> = filter size, p<sup>[_l_]</sup> = padding, s<sup>[_l_]</sup> = stride, <img src="https://latex.codecogs.com/gif.latex?\inline&space;n_{c}^{[l]}" title="n_{c}^{[l]}" />= # of filters, here c stands for # of channels.
 
-For each filter: 
+For each filter: <img src="https://latex.codecogs.com/gif.latex?\inline&space;f^{[l]}*f^{[l]}*n_c^{[l-1]}" title="f^{[l]}*f^{[l]}*n_c^{[l-1]}" />
