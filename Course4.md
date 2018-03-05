@@ -17,3 +17,5 @@ Output: <img src="https://latex.codecogs.com/gif.latex?\inline&space;n_{h}^{[l]}
 f<sup>[_l_]</sup> = filter size, p<sup>[_l_]</sup> = padding, s<sup>[_l_]</sup> = stride, <img src="https://latex.codecogs.com/gif.latex?\inline&space;n_{c}^{[l]}" title="n_{c}^{[l]}" />= # of filters, here c stands for # of channels.
 
 For each filter: <img src="https://latex.codecogs.com/gif.latex?\inline&space;f^{[l]}*f^{[l]}*n_c^{[l-1]}" title="f^{[l]}*f^{[l]}*n_c^{[l-1]}" />
+
+Activations applied on results  of convolutions: <img src="https://latex.codecogs.com/gif.latex?\inline&space;a^{[l]}&space;\rightarrow&space;n_{h}^{[l]}*n_{w}^{[l]}*n_{c}^{[l]}" title="a^{[l]} \rightarrow n_{h}^{[l]}*n_{w}^{[l]}*n_{c}^{[l]}" />
